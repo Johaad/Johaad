@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**Johaad/Johaad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Jihad and I'm a computer science student attending Lunds Tekniska Högskola.
 
-Here are some ideas to get you started:
+I like to build out of my imagination, mostly in Java. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+That has let me to build a couple of projects in Java.
+
+Building is fun, which is why I'm always open to learn and build new things. 
+
+Fun fact: 
+* I also have a couple social media accounts where I try new food and post about it!
+
+
+
+
+
